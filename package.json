@@ -1,0 +1,67 @@
+{
+  "name": "avatarcut",
+  "version": "1.0.0",
+  "description": "End-to-end AI avatar video production pipeline: script/audio to voice, scene planning, visual sourcing, HeyGen presenter integration, and Remotion local/Lambda rendering",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "avatarcut": "tsx src/cli.ts",
+    "ui": "tsx src/cli.ts ui",
+    "ui:build": "vite build -c src/ui/web/vite.config.ts",
+    "ui:dev": "vite -c src/ui/web/vite.config.ts"
+  },
+  "keywords": [
+    "ai-avatar",
+    "video-generation",
+    "remotion",
+    "heygen",
+    "aws-lambda",
+    "cli",
+    "typescript",
+    "mcp"
+  ],
+  "author": "Tharusha Nayanajith",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tharusha-nayanajith/avatarcut.git"
+  },
+  "homepage": "https://github.com/tharusha-nayanajith/avatarcut#readme",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.314",
+    "@aws-sdk/client-s3": "^3.1161.0",
+    "@aws-sdk/s3-request-presigner": "^3.1161.0",
+    "@hono/node-server": "^2.1.6",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@remotion/bundler": "^4.0.539",
+    "@remotion/lambda": "4.0.539",
+    "@remotion/renderer": "^4.0.539",
+    "commander": "^15.0.0",
+    "dotenv": "^18.0.9",
+    "hono": "^4.13.16",
+    "open": "^11.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.539",
+    "vite": "^8.3.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.539",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  },
+  "bin": {
+    "avatarcut": "src/cli.ts"
+  }
+}
